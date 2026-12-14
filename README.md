@@ -15,7 +15,7 @@
 | Education | MS Information Systems, Washington University in St. Louis · BS Computer Engineering, Universidad Simón Bolívar |
 | Based | New York · English and Spanish |
 
-## By the numbers (verified 2026-11-24 14:28 ET)
+## By the numbers
 
 | Figure | Source |
 |---|---|
