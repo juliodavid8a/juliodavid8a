@@ -22,7 +22,7 @@
 | **3,595 merged pull requests across 17 repositories (Jan–Nov 24, 2026, verified 2026-11-24 14:28 ET)** | GitHub search API, one query per owned repository: `is:pr is:merged repo:juliodavid8a/{repo} merged:2026-01-01..2026-11-24`. 17 of 20 owned repos had at least one merged PR. Cross-checked with `is:pr is:merged user:juliodavid8a merged:2026-01-01..2026-11-24`. |
 | **2,576** work items (Forms) taken to the final `persist` phase | Perse workspace summary (as of 2026-11-18) |
 | **10,768** passing tests in the Perse server suite, run in 3 shards | Perse CI, main-line run of Nov 18 |
-| **184** forward-only SQL migrations in Perse (numbered 001 to 189) | `packages/store/src/migrations` |
+| **184** forward-only SQL migrations in Perse (numbered 001 to 189) | `packages/store/src/migrations` (as of 2026-11-18) |
 | **~186k** lines of TypeScript source and **~238k** lines of tests in Perse | `git ls-files` + `wc -l`, blank lines included (as of 2026-11-18) |
 | **232** autonomous agent sessions in the last 24 hours | Perse workspace summary (as of 2026-11-18) |
 
